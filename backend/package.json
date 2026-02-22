@@ -1,0 +1,17 @@
+{
+    "name": "backend",
+    "scripts": {
+        "dev": "ts-node index.ts"
+    },
+    "dependencies": {
+        "cors": "^2.8.5",
+        "express": "^4.18.2"
+    },
+    "devDependencies": {
+        "@types/cors": "*",
+        "@types/express": "*",
+        "@types/node": "*",
+        "ts-node": "*",
+        "typescript": "*"
+    }
+}

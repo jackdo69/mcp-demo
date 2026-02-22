@@ -1,0 +1,12 @@
+{
+    "name": "mcp-demo",
+    "private": true,
+    "scripts": {
+        "predev": "lsof -ti:3000,3001,5173 | xargs kill -9 2>/dev/null || true",
+        "dev": "pnpm --parallel --filter './backend' --filter './mcp' --filter './frontend' run dev",
+        "ollama:ps": "ollama ps"
+    },
+    "devDependencies": {
+        "typescript": "^5.0.0"
+    }
+}
